@@ -526,7 +526,19 @@
         }
 
         /* REKLAMNÍ MÍSTA */
-        .ad-slot { display: flex; justify-content: center; align-items: center; margin: 0 0 25px; overflow: hidden; }
+        .ad-slot {
+            width: 100%;
+            min-height: 90px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0 0 25px;
+            padding: 12px;
+            border-radius: 20px;
+            background: rgba(15, 12, 28, 0.55);
+            border: 1px solid var(--panel-border);
+            overflow: visible;
+        }
         .ad-slot:empty { display: none; }
         .ad-slot.in-sidebar { margin: 25px 0 0; }
 
@@ -799,7 +811,7 @@
         .sort-option.active { color: #e9d5ff; font-weight: 700; background: rgba(147, 51, 234, 0.2); }
 
         /* GALERIE */
-        .content-area { flex-grow: 1; }
+        .content-area { flex-grow: 1; min-width: 0; }
 
         .model-grid {
             display: grid;
@@ -1024,11 +1036,7 @@
                     <div class="tags-list" id="extra-categories-tags-list"></div>
                 </div>
 
-                <!-- Postranní reklamní místo (Native Banner) -->
-                <div class="ad-slot in-sidebar" id="ad-slot-side">
-                    <script async="async" data-cfasync="false" src="https://brijmohan.org/21/068332313213342504263d6d16b2ae7f"></script>
-                    <div id="container-068332313213342504263d6d16b2ae7f"></div>
-                </div>
+                <div class="ad-slot in-sidebar" id="ad-slot-side"></div>
             </div>
 
             <!-- PRAVÁ SEKCE: GALERIE -->
@@ -1048,7 +1056,13 @@
                         </div>
                     </div>
                 </div>
-                <div class="ad-slot" id="ad-slot-top"></div>
+
+                <!-- Native Banner v plné šířce nad galerií -->
+                <div class="ad-slot" id="ad-slot-top">
+                    <script async="async" data-cfasync="false" src="https://brijmohan.org/21/068332313213342504263d6d16b2ae7f"></script>
+                    <div id="container-068332313213342504263d6d16b2ae7f"></div>
+                </div>
+
                 <div class="model-grid" id="model-grid">
                     <div class="no-results" id="no-results">No models found.</div>
                 </div>
@@ -1150,6 +1164,8 @@
             { name: "Jamelizzz", img: "https://i.ibb.co/B0cjW2w/image.png", url: "https://lockr.net/4jz3bRUp", category: "onlyfans", country: "us", age: 26 },
             { name: "Damania", img: "https://i.ibb.co/S45qK18P/image.png", url: "https://lockr.net/o62JWQIu", category: "onlyfans", country: "us", age: 23 },
             { name: "Belle Delphine", img: "https://i.ibb.co/B20Tf8z1/image.png", url: "https://lockr.net/cJG4kxwK", category: "onlyfans", country: "us", age: 27 },
+            { name: "Mikaela Lafuente", img: "https://i.ibb.co/4wcxM7zj/a5b32856-42ba-4992-a0b5-067176d3a630.webp", url: "https://premium.net/ZcLV3kFy", category: "onlyfans", country: "us", age: 24 },
+            { name: "Lexi Marvel", img: "https://i.ibb.co/hp6S2Cw/image.png", url: "https://premium.net/9ak9uXyW", category: "onlyfans", country: "us", age: 26 },
 
             // USA INFLUENCERS
             { name: "at.rachel", img: "https://i.ibb.co/3mwHnzHj/image.png", url: "https://lockr.to/3VmA8c01", category: "influencers", country: "us", age: 23 },
@@ -1166,7 +1182,8 @@
             { name: "IceSpice", img: "https://i.ibb.co/8gb0NF60/image.png", url: "https://lockr.to/cZaKm5SI", category: "celebrities", country: "us", age: 26 },
             { name: "Sabrina Carpenter", img: "https://i.ibb.co/YBq4L2Vr/image.png", url: "https://lockr.so/uvsL2eeP", category: "celebrities", country: "us", age: 27 },
             { name: "Billie Eillish", img: "https://i.ibb.co/XxRS8X4p/image.png", url: "https://lockr.net/TXQUT26n", category: "celebrities", country: "us", age: 24 },
-
+            { name: "Hayley Atwell", img: "https://i.ibb.co/21SzwCCT/image.png", url: "https://premium.net/Q9RrJWLa", category: "celebrities", country: "us", age: 44 },
+            
             // GERMAN ONLYFANS
             { name: "Samantra", img: "https://i.ibb.co/3m0MNf08/image.png", url: "https://lockr.to/gKOXrCLq", category: "onlyfans", country: "de", age: 23 },
             { name: "mellooow", img: "https://i.ibb.co/jvGhSkbm/image.png", url: "https://lockr.to/j3x6D1qM", category: "onlyfans", country: "de", age: 21 },
